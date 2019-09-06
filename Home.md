@@ -13,9 +13,7 @@ Move furniture around your home with minimal effort. Do you want to rearrange yo
 Frost a cake. People usually use pastry bags in case they want to frost a cake. But, instead of …
 Make your brown sugar softer. Using a microwave oven is still a controversial topic and since this …
 See all full list on healthandlovepage.com
-
-https://www.bing.com/images/search?view=detailV2&ccid=kKN9JciN&id=41B7A509263E356BA6A965CCAD4B2FC266E0EF5A&thid=OIP.kKN9JciNE8FmMAtFRQazaAHaFj&mediaurl=http%3a%2f%2fimg.thrfun.com%2fimg%2f075%2f541%2faluminum_foil_l1.jpg&exph=350&expw=467&q=uses+of+aluminium+foil+wikipedia&simid=608009072902343215&selectedIndex=2
-
+![](https://5.imimg.com/data5/IW/KY/MY-38984327/aluminium-foil-paper-500x500.jpg)
 
 ## 2.wooden planks
 A plank is timber that is flat, elongated, and rectangular with parallel faces that are higher and longer than wide. Used primarily in carpentry, planks are critical in the construction of ships, houses, bridges, and many other structures.[1] Planks also serve as supports to form shelves and tables. 
@@ -37,8 +35,8 @@ The plank was the basis of maritime transport: wood floats on water, and abundan
 ## uses of wooden planks
 such material as wood has multiple uses. thats not a new fact because wood has been used since the ancient times and it still remains in the modern civilization today we are going to prevent you with the 10 common uses of wooden that all of us but its not too bad to remaind you about them in any case
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj7Q2wAlIs3ARSzss8JD68aU-t_T_aqDLclBGvEunTvEye8OwIDg)
 
-https://www.bing.com/images/search?q=Art+On+Wood+Planks&FORM=IRIBIP
 
 ## 3.discharge belts
  is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more. 
@@ -46,8 +44,7 @@ https://www.bing.com/images/search?q=Art+On+Wood+Planks&FORM=IRIBIP
 ## uses of discharge belts
 belt conveyors are used in self unloading bulk freighters and in live bottom trucks belt convey or technology is also used in convey or transport such as moving sidewalks or escalators as well as on many manufacturing assembly lines stores often have conveyor belts at the check out counter to move shopping iteams
 
-https://www.bing.com/images/search?view=detailV2&ccid=VD1NZ%2fGa&id=EE6DE9909D79443A7969A8957DC2A5849C1E3AFD&thid=OIP.VD1NZ_GaI47cmcrjefhUegAAAA&mediaurl=https%3a%2f%2fupload.wikimedia.org%2fwikipedia%2fcommons%2fthumb%2fb%2fbe%2fFlachriemen.png%2f220px-Flachriemen.png&exph=197&expw=220&q=uses+of+discharge+belt+wikipedia&simid=608042784073974709&selectedIndex=14
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMWHVubBzqHqKvK4GOWw7Is5RsPDpXkbiGVkMLSpTCHL1GiQZZ)
 ## 4.chocolate
 Chocolate
 
@@ -66,6 +63,7 @@ The seeds of the cacao tree have an intense bitter taste and must be fermented t
 
 Some more unusual uses for chocolate have been documented in the past. It can be melted and used as an interesting item of clothing such as a dress or corset (if applied thickly). It can be moulded into a number of shapes, such as an edible model of a house. 
 
-Chocolate has many versatile uses that fall outside of the traditional confectionary boundaries. In the past it has been used as a medicinal remedy and a currency; now it is sometimes moulded into large chocolate sculptures or melted into chocolate fountains, or even used in extreme examples of fashion wear.
+Chocolate has many versatile uses that fall outside of the traditional confectionary boundaries. In the past it has been used as a medicinal remedy and a currency; now it is sometimes moulded into large chocolate sculptures or melted into chocolate fountains, or even used in extreme examples of fashion wear!
 
-https://www.bing.com/images/search?view=detailV2&ccid=wVyhi34L&id=871EE2095A87F08087304E80EF602B71E5407C48&thid=OIP.wVyhi34Lv6LXnZL1d8mlugHaE8&mediaurl=https%3a%2f%2fwww.nutritionadvance.com%2fwp-content%2fuploads%2f2016%2f10%2fdifferences-between-dark-milk-chocolate.jpg&exph=734&expw=1100&q=chocolate&simid=608039777628389864&selectedIndex=2
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_xDhAPA0vcKSvVnkE4XOkpha-a1_1C5erO5GdQPzYgl5mCMlw)
+
